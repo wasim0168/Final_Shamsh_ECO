@@ -1,7 +1,5 @@
 import { Metadata, Viewport } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
-import Script from 'next/script';
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
@@ -14,9 +12,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Solar Panel Recycling in India | SHAMSH ECO',
+  title: 'Solar Panel Recycling Company in India | SHAMSH ECO',
   description:
-    'SHAMSH ECO offers CPCB-compliant solar panel recycling in India with 95% material recovery. Pan-India pickup, silicon recovery & e-waste recycling. Get a free quote.',
+    'SHAMSH ECO offers CPCB-compliant solar panel recycling in India with 95% material recovery, pan-India pickup and silicon recovery. Get a free quote.',
   keywords: [
     'solar panel recycling',
     'solar panel recycling India',
@@ -40,13 +38,9 @@ export const metadata: Metadata = {
   category: 'Solar Panel Recycling',
   alternates: {
     canonical: 'https://shamsheco.com/information',
-    languages: {
-      'en-IN': 'https://shamsheco.com/information',
-      'hi-IN': 'https://shamsheco.com/hi/information',
-    },
   },
   openGraph: {
-    title: 'Solar Panel Recycling in India | SHAMSH ECO',
+    title: 'Solar Panel Recycling Company in India | SHAMSH ECO',
     description:
       'CPCB-compliant solar panel recycling with 95% material recovery. Pan-India pickup, silicon recovery, and sustainable solar waste management.',
     url: 'https://shamsheco.com/information',
@@ -66,7 +60,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@shamsheco',
     creator: '@shamsheco',
-    title: 'Solar Panel Recycling in India | SHAMSH ECO',
+    title: 'Solar Panel Recycling Company in India | SHAMSH ECO',
     description: 'India\'s trusted solar panel recycling company. 95% material recovery. Pan India service.',
     images: ['https://shamsheco.com/images/solar-panel-recycling-twitter.jpg'],
   },
@@ -168,7 +162,7 @@ export default function InformationPage() {
         '@type': 'WebPage',
         '@id': 'https://shamsheco.com/information#webpage',
         url: 'https://shamsheco.com/information',
-        name: 'Solar Panel Recycling in India | SHAMSH ECO',
+        name: 'Solar Panel Recycling Company in India | SHAMSH ECO',
         description: 'Information about solar panel recycling, solar waste management, material recovery, and sustainable resource recovery.',
         isPartOf: { '@id': 'https://shamsheco.com/#website' },
         about: { '@id': 'https://shamsheco.com/#organization' },
@@ -206,11 +200,9 @@ export default function InformationPage() {
 
   return (
     <>
-      <Script
-        id="information-structured-data"
+      <script
         type="application/ld+json"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
       />
 
       <div className="min-h-screen bg-white font-sans">
@@ -246,7 +238,7 @@ export default function InformationPage() {
             </div>
           </div>
         </section>
-        <article className="py-14 md:py-18 bg-white">
+        <article className="py-14 md:py-20 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-800 mb-6">
@@ -286,7 +278,7 @@ export default function InformationPage() {
                   <li><strong>Regulatory compliance</strong> — Meeting E-Waste Management Rules 2022 and CPCB guidelines.</li>
                 </ul>
 
-                <h3 className="text-2xl font-bold text-gray-800 pt-4">Our Solar Panel Recycling Process</h3>
+                <h3 className="text-2xl font-bold text-gray-800 pt-4">How We Recycle Your Solar Panels</h3>
                 <p>
                   SHAMSH ECO follows a scientifically designed, multi-stage <strong>solar panel recycling
                   process</strong> that maximizes material recovery while minimizing environmental impact.
@@ -306,7 +298,7 @@ export default function InformationPage() {
                   If you are searching for <strong>&quot;solar panel recycling near me&quot;</strong> or
                   <strong> &quot;where to dispose of old solar panels in India&quot;</strong>, SHAMSH ECO is your
                   trusted partner. We provide free consultations, competitive pricing, and complete
-                  documentation including <strong>recycling certificates</strong> for ESG and compliance reporting.
+                  documentation including <strong>recycling certificates</strong> for ESG and compliance reporting.{' '}
                   <Link href="/contactUs" className="text-green-700 font-semibold underline hover:text-green-900">
                     Contact us today
                   </Link> to schedule a pickup or request a customized quotation.
