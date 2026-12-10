@@ -274,7 +274,7 @@ const Footer = () => {
                 </div>
               </div>
 
-              <div className="flex gap-3 pt-4">
+              {/* <div className="flex gap-3 pt-4">
                 {footerData.socialLinks.map((item, index) => {
                   const Icon = item.icon;
                   return (
@@ -290,7 +290,7 @@ const Footer = () => {
                     </a>
                   );
                 })}
-              </div>
+              </div> */}
             </div>
 
             {/* Quick Links */}
